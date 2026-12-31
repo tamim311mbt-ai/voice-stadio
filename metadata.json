@@ -1,0 +1,6 @@
+{
+  "name": "Kotha Studio",
+  "description": "Dark-themed Bengali voiceover and synchronized SRT subtitle studio powered by Gemini TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
